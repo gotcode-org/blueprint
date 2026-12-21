@@ -1,0 +1,12 @@
+schema_version: 1
+
+id: "01MAB90WDS9XDMY9B6HJRMG9XS"
+name: "blueprint"
+description: >-
+  A self-hosted project management platform for organizing projects,
+  roadmaps, backlogs, tasks, and workflows, with a Git-native foundation
+  and a path from local development tool to multi-user, multi-project server.
+
+organization: "GotCode Collective"
+license: "AGPL-3.0-only"
+status: "active"
